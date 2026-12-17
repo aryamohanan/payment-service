@@ -2,6 +2,7 @@ package main
 
 import (
 	"net/http"
+	"strings" // <-- Add this import
 
 	"github.com/gin-gonic/gin"
 	"golang.org/x/net/html"
